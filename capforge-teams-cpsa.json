@@ -1,0 +1,566 @@
+{
+  "schemaVersion": 5,
+  "league": {
+    "startingSalaryCap": 300000000,
+    "conferences": [
+      "West",
+      "East"
+    ],
+    "divisions": [
+      "B.C.",
+      "Alberta",
+      "Saskatchewan",
+      "Manitoba",
+      "Quebec",
+      "Atlantic",
+      "Ontario",
+      "Metro"
+    ]
+  },
+  "teams": [
+    {
+      "teamId": 30,
+      "abbr": "VAN",
+      "city": "Vancouver",
+      "name": "Goldeneyes",
+      "stadium": "",
+      "market": 62,
+      "roof": "open",
+      "conference": "West",
+      "division": "B.C.",
+      "colors": {
+        "primary": "#104480",
+        "secondary": "#E9E6D7",
+        "tertiary": "#AD6D43"
+      },
+      "logo": "assets/logos/van.png"
+    },
+    {
+      "teamId": 31,
+      "abbr": "VIC",
+      "city": "Victoria",
+      "name": "Wolves",
+      "stadium": "",
+      "market": 28,
+      "roof": "open",
+      "conference": "West",
+      "division": "B.C.",
+      "colors": {
+        "primary": "#502274",
+        "secondary": "#A32CD6",
+        "tertiary": "#999D9F"
+      },
+      "logo": "assets/logos/vic.png"
+    },
+    {
+      "teamId": 11,
+      "abbr": "KEL",
+      "city": "Kelowna",
+      "name": "Falcons",
+      "stadium": "",
+      "market": 22,
+      "roof": "open",
+      "conference": "West",
+      "division": "B.C.",
+      "colors": {
+        "primary": "#B6244F",
+        "secondary": "#272727",
+        "tertiary": "#FFFFFF"
+      },
+      "logo": "assets/logos/kel.png"
+    },
+    {
+      "teamId": 1,
+      "abbr": "ABB",
+      "city": "Abbotsford",
+      "name": "Mustangs",
+      "stadium": "",
+      "market": 20,
+      "roof": "open",
+      "conference": "West",
+      "division": "B.C.",
+      "colors": {
+        "primary": "#305151",
+        "secondary": "#000000",
+        "tertiary": "#FFFFFF"
+      },
+      "logo": "assets/logos/abb.png"
+    },
+    {
+      "teamId": 6,
+      "abbr": "EDM",
+      "city": "Edmonton",
+      "name": "Elk",
+      "stadium": "",
+      "market": 55,
+      "roof": "open",
+      "conference": "West",
+      "division": "Alberta",
+      "colors": {
+        "primary": "#2A5234",
+        "secondary": "#FFB81C",
+        "tertiary": "#FFFFFF"
+      },
+      "logo": "assets/logos/edm.png"
+    },
+    {
+      "teamId": 4,
+      "abbr": "CGY",
+      "city": "Calgary",
+      "name": "Stampeders",
+      "stadium": "",
+      "market": 58,
+      "roof": "open",
+      "conference": "West",
+      "division": "Alberta",
+      "colors": {
+        "primary": "#C8012E",
+        "secondary": "#231F20",
+        "tertiary": "#FFFFFF"
+      },
+      "logo": "assets/logos/cgy.png"
+    },
+    {
+      "teamId": 20,
+      "abbr": "RD",
+      "city": "Red Deer",
+      "name": "Drillers",
+      "stadium": "",
+      "market": 10,
+      "roof": "open",
+      "conference": "West",
+      "division": "Alberta",
+      "colors": {
+        "primary": "#000000",
+        "secondary": "#7F7F7F",
+        "tertiary": "#FEFEFE"
+      },
+      "logo": "assets/logos/rd.png"
+    },
+    {
+      "teamId": 2,
+      "abbr": "BNF",
+      "city": "Banff",
+      "name": "Peaks",
+      "stadium": "",
+      "market": 4,
+      "roof": "open",
+      "conference": "West",
+      "division": "Alberta",
+      "colors": {
+        "primary": "#245779",
+        "secondary": "#AED9FD",
+        "tertiary": "#30A6A8"
+      },
+      "logo": "assets/logos/bnf.png"
+    },
+    {
+      "teamId": 24,
+      "abbr": "SAS",
+      "city": "Saskatoon",
+      "name": "Roughriders",
+      "stadium": "",
+      "market": 28,
+      "roof": "open",
+      "conference": "West",
+      "division": "Saskatchewan",
+      "colors": {
+        "primary": "#006441",
+        "secondary": "#FFFFFF",
+        "tertiary": "#000000"
+      },
+      "logo": "assets/logos/sas.png"
+    },
+    {
+      "teamId": 21,
+      "abbr": "REG",
+      "city": "Regina",
+      "name": "Prairie Dogs",
+      "stadium": "",
+      "market": 25,
+      "roof": "open",
+      "conference": "West",
+      "division": "Saskatchewan",
+      "colors": {
+        "primary": "#936F65",
+        "secondary": "#CEB888",
+        "tertiary": "#B5917B"
+      },
+      "logo": "assets/logos/reg.png"
+    },
+    {
+      "teamId": 14,
+      "abbr": "MJT",
+      "city": "Moose Jaw",
+      "name": "Thunderbirds",
+      "stadium": "",
+      "market": 6,
+      "roof": "open",
+      "conference": "West",
+      "division": "Saskatchewan",
+      "colors": {
+        "primary": "#E3173E",
+        "secondary": "#2C2826",
+        "tertiary": "#FFC857"
+      },
+      "logo": "assets/logos/mjt.png"
+    },
+    {
+      "teamId": 18,
+      "abbr": "PAB",
+      "city": "Prince Albert",
+      "name": "Polar Bears",
+      "stadium": "",
+      "market": 6,
+      "roof": "open",
+      "conference": "West",
+      "division": "Saskatchewan",
+      "colors": {
+        "primary": "#FFFFFF",
+        "secondary": "#00AFAA",
+        "tertiary": "#000000"
+      },
+      "logo": "assets/logos/pab.png"
+    },
+    {
+      "teamId": 32,
+      "abbr": "WIN",
+      "city": "Winnipeg",
+      "name": "Sirens",
+      "stadium": "",
+      "market": 45,
+      "roof": "open",
+      "conference": "West",
+      "division": "Manitoba",
+      "colors": {
+        "primary": "#00B9B3",
+        "secondary": "#011E42",
+        "tertiary": "#EB8B04"
+      },
+      "logo": "assets/logos/win.png"
+    },
+    {
+      "teamId": 17,
+      "abbr": "POR",
+      "city": "Portage",
+      "name": "Explorers",
+      "stadium": "",
+      "market": 5,
+      "roof": "open",
+      "conference": "West",
+      "division": "Manitoba",
+      "colors": {
+        "primary": "#1D2F6F",
+        "secondary": "#FAC647",
+        "tertiary": "#8390FA"
+      },
+      "logo": "assets/logos/por.png"
+    },
+    {
+      "teamId": 3,
+      "abbr": "BRN",
+      "city": "Brandon",
+      "name": "Buffalos",
+      "stadium": "",
+      "market": 8,
+      "roof": "open",
+      "conference": "West",
+      "division": "Manitoba",
+      "colors": {
+        "primary": "#403C38",
+        "secondary": "#CCC5B9",
+        "tertiary": "#FFFFFF"
+      },
+      "logo": "assets/logos/brn.png"
+    },
+    {
+      "teamId": 25,
+      "abbr": "SEL",
+      "city": "Selkirk",
+      "name": "Lynx",
+      "stadium": "",
+      "market": 5,
+      "roof": "open",
+      "conference": "West",
+      "division": "Manitoba",
+      "colors": {
+        "primary": "#1B998B",
+        "secondary": "#231F20",
+        "tertiary": "#E3E5E6"
+      },
+      "logo": "assets/logos/sel.png"
+    },
+    {
+      "teamId": 23,
+      "abbr": "SAG",
+      "city": "Saguenay",
+      "name": "Steelhawks",
+      "stadium": "",
+      "market": 18,
+      "roof": "open",
+      "conference": "East",
+      "division": "Quebec",
+      "colors": {
+        "primary": "#5E1B37",
+        "secondary": "#D44A07",
+        "tertiary": "#B0AEB4"
+      },
+      "logo": "assets/logos/sag.png"
+    },
+    {
+      "teamId": 7,
+      "abbr": "GAS",
+      "city": "Gaspe",
+      "name": "Monarchs",
+      "stadium": "",
+      "market": 3,
+      "roof": "open",
+      "conference": "East",
+      "division": "Quebec",
+      "colors": {
+        "primary": "#8033C3",
+        "secondary": "#000000",
+        "tertiary": "#FEFFFE"
+      },
+      "logo": "assets/logos/gas.png"
+    },
+    {
+      "teamId": 26,
+      "abbr": "SHE",
+      "city": "Sherbrooke",
+      "name": "Sentinals",
+      "stadium": "",
+      "market": 18,
+      "roof": "open",
+      "conference": "East",
+      "division": "Quebec",
+      "colors": {
+        "primary": "#E3173E",
+        "secondary": "#7BA3D6",
+        "tertiary": "#000000"
+      },
+      "logo": "assets/logos/she.png"
+    },
+    {
+      "teamId": 22,
+      "abbr": "RIM",
+      "city": "Rimouski",
+      "name": "Orcas",
+      "stadium": "",
+      "market": 6,
+      "roof": "open",
+      "conference": "East",
+      "division": "Quebec",
+      "colors": {
+        "primary": "#000000",
+        "secondary": "#00B194",
+        "tertiary": "#FFFFFF"
+      },
+      "logo": "assets/logos/rim.png"
+    },
+    {
+      "teamId": 27,
+      "abbr": "STJ",
+      "city": "St. John's",
+      "name": "Navigators",
+      "stadium": "",
+      "market": 22,
+      "roof": "open",
+      "conference": "East",
+      "division": "Atlantic",
+      "colors": {
+        "primary": "#305151",
+        "secondary": "#3F3734",
+        "tertiary": "#FFFFFF"
+      },
+      "logo": "assets/logos/stj.png"
+    },
+    {
+      "teamId": 9,
+      "abbr": "HAL",
+      "city": "Halifax",
+      "name": "Admirals",
+      "stadium": "",
+      "market": 30,
+      "roof": "open",
+      "conference": "East",
+      "division": "Atlantic",
+      "colors": {
+        "primary": "#0063A1",
+        "secondary": "#FAA32C",
+        "tertiary": "#FFFFFF"
+      },
+      "logo": "assets/logos/hal.png"
+    },
+    {
+      "teamId": 12,
+      "abbr": "MON",
+      "city": "Moncton",
+      "name": "Mariners",
+      "stadium": "",
+      "market": 14,
+      "roof": "open",
+      "conference": "East",
+      "division": "Atlantic",
+      "colors": {
+        "primary": "#00344E",
+        "secondary": "#00A843",
+        "tertiary": "#EEEDED"
+      },
+      "logo": "assets/logos/mon.png"
+    },
+    {
+      "teamId": 5,
+      "abbr": "CHA",
+      "city": "Charlottetown",
+      "name": "Whalers",
+      "stadium": "",
+      "market": 10,
+      "roof": "open",
+      "conference": "East",
+      "division": "Atlantic",
+      "colors": {
+        "primary": "#48A078",
+        "secondary": "#FFDA22",
+        "tertiary": "#181819"
+      },
+      "logo": "assets/logos/cha.png"
+    },
+    {
+      "teamId": 29,
+      "abbr": "TOR",
+      "city": "Toronto",
+      "name": "Scepters",
+      "stadium": "",
+      "market": 100,
+      "roof": "open",
+      "conference": "East",
+      "division": "Ontario",
+      "colors": {
+        "primary": "#307FE2",
+        "secondary": "#FFBB1C",
+        "tertiary": "#0C1D38"
+      },
+      "logo": "assets/logos/tor.png"
+    },
+    {
+      "teamId": 10,
+      "abbr": "HAM",
+      "city": "Hamilton",
+      "name": "Havoc",
+      "stadium": "",
+      "market": 40,
+      "roof": "open",
+      "conference": "East",
+      "division": "Ontario",
+      "colors": {
+        "primary": "#66141C",
+        "secondary": "#E2D2B9",
+        "tertiary": "#F3A90C"
+      },
+      "logo": "assets/logos/ham.png"
+    },
+    {
+      "teamId": 28,
+      "abbr": "SUB",
+      "city": "Sudbury",
+      "name": "Giants",
+      "stadium": "",
+      "market": 15,
+      "roof": "open",
+      "conference": "East",
+      "division": "Ontario",
+      "colors": {
+        "primary": "#8B95C9",
+        "secondary": "#FFFFFF",
+        "tertiary": "#FFFFFF"
+      },
+      "logo": "assets/logos/sub.png"
+    },
+    {
+      "teamId": 15,
+      "abbr": "NBY",
+      "city": "North Bay",
+      "name": "Phoenix",
+      "stadium": "",
+      "market": 7,
+      "roof": "open",
+      "conference": "East",
+      "division": "Ontario",
+      "colors": {
+        "primary": "#8F2C56",
+        "secondary": "#FFFFFF",
+        "tertiary": "#FFFFFF"
+      },
+      "logo": "assets/logos/nby.png"
+    },
+    {
+      "teamId": 16,
+      "abbr": "OTT",
+      "city": "Ottawa",
+      "name": "Charge",
+      "stadium": "",
+      "market": 55,
+      "roof": "open",
+      "conference": "East",
+      "division": "Metro",
+      "colors": {
+        "primary": "#A51B2F",
+        "secondary": "#FDB81E",
+        "tertiary": "#4B4F54"
+      },
+      "logo": "assets/logos/ott.png"
+    },
+    {
+      "teamId": 13,
+      "abbr": "MTL",
+      "city": "Montreal",
+      "name": "Victoire",
+      "stadium": "",
+      "market": 70,
+      "roof": "open",
+      "conference": "East",
+      "division": "Metro",
+      "colors": {
+        "primary": "#852734",
+        "secondary": "#011E42",
+        "tertiary": "#E2D4C4"
+      },
+      "logo": "assets/logos/mtl.png"
+    },
+    {
+      "teamId": 19,
+      "abbr": "QUE",
+      "city": "Quebec City",
+      "name": "Voyagers",
+      "stadium": "",
+      "market": 40,
+      "roof": "open",
+      "conference": "East",
+      "division": "Metro",
+      "colors": {
+        "primary": "#003CA5",
+        "secondary": "#000000",
+        "tertiary": "#FFFFFF"
+      },
+      "logo": "assets/logos/que.png"
+    },
+    {
+      "teamId": 8,
+      "abbr": "GAT",
+      "city": "Gatineau",
+      "name": "Guardians",
+      "stadium": "",
+      "market": 28,
+      "roof": "open",
+      "conference": "East",
+      "division": "Metro",
+      "colors": {
+        "primary": "#303D48",
+        "secondary": "#FCC515",
+        "tertiary": "#ABAFB2"
+      },
+      "logo": "assets/logos/gat.png"
+    }
+  ]
+}
